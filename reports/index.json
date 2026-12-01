@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-200843-tmqu",
+      "title": "The Developër",
+      "commanders": [
+        "The Developër"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-01T02:08:43.000Z",
+      "dateEnd": "2026-12-01T03:00:00.324Z",
+      "dateLabel": "11/30/2026, 8:08:43 PM - 11/30/2026, 9:00:00 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261130-200843-tmqu",
+      "publishedBy": "PrezAsthon",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 38,
+        "avgEnemySize": 48
+      }
+    },
+    {
       "id": "20261130-191230-d2n6",
       "title": "Nallusion, The Developër",
       "commanders": [
