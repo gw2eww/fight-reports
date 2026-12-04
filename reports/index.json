@@ -5,9 +5,41 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261203-181436-61hz",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "ECA67DFD-F97A-EF11-81A9-8FB5CFBE7766",
+        "name": "Learning The Hard Way",
+        "tag": "FAFO"
+      },
+      "dateStart": "2026-12-04T02:14:36.000Z",
+      "dateEnd": "2026-12-04T03:50:41.132Z",
+      "dateLabel": "12/3/2026, 6:14:36 PM - 12/3/2026, 7:50:41 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261203-181436-61hz",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 15,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 7,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 56
+      }
+    },
     {
       "id": "20261130-200843-tmqu",
       "title": "The Developër",
