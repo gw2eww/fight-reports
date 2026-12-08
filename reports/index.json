@@ -5,9 +5,36 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.29.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261207-182512-sqgg",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "307A0C07-ABF2-F111-BB23-1221ED2FB4CF",
+        "name": "Prez On A",
+        "tag": "PEZ"
+      },
+      "dateStart": "2026-12-08T02:25:12.000Z",
+      "dateEnd": "2026-12-08T03:16:03.612Z",
+      "dateLabel": "12/7/2026, 6:25:12 PM - 12/7/2026, 7:16:03 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261207-182512-sqgg",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 24,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 54
+      }
+    },
     {
       "id": "20261204-181110-a6dc",
       "title": "Charrmander Harasho",
