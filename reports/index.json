@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261218-181326-ey1b",
+      "title": "Dub Grumble",
+      "commanders": [
+        "Dub Grumble"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-19T02:13:26.000Z",
+      "dateEnd": "2026-12-19T03:26:02.193Z",
+      "dateLabel": "12/18/2026, 6:13:26 PM - 12/18/2026, 7:26:02 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261218-181326-ey1b",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 0.4666666666666667,
+        "mapSlices": [
+          {
+            "name": "Edge of the Mists",
+            "value": 8,
+            "color": "#64748b"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 7,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261217-173844-agfa",
       "title": "Mesmer Kamoidra",
       "commanders": [
