@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261221-182057-4hnl",
+      "title": "The Developër",
+      "commanders": [
+        "The Developër"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-22T02:20:57.000Z",
+      "dateEnd": "2026-12-22T02:34:30.559Z",
+      "dateLabel": "12/21/2026, 6:20:57 PM - 12/21/2026, 6:34:30 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261221-182057-4hnl",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 3,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 91
+      }
+    },
+    {
       "id": "20261218-181326-ey1b",
       "title": "Dub Grumble",
       "commanders": [
