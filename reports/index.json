@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.37.0"
   },
   "entries": [
+    {
+      "id": "20261226-180806-gssh",
+      "title": "Prez Ashtonn",
+      "commanders": [
+        "Prez Ashtonn"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-27T02:08:06.000Z",
+      "dateEnd": "2026-12-27T02:54:39.351Z",
+      "dateLabel": "12/26/2026, 6:08:06 PM - 12/26/2026, 6:54:39 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261226-180806-gssh",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 27,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 37,
+        "avgEnemySize": 59
+      }
+    },
     {
       "id": "20261221-182057-4hnl",
       "title": "The Developër",
