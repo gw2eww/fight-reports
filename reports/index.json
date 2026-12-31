@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.37.0"
+    "version": "3.38.0"
   },
   "entries": [
+    {
+      "id": "20261230-182905-eljt",
+      "title": "Mesmer Kamoidra",
+      "commanders": [
+        "Mesmer Kamoidra"
+      ],
+      "guild": {
+        "id": "EA176DD1-F15B-ED11-81A9-8FB5CFBE7766",
+        "name": "Engaging Without Warning",
+        "tag": "EWW"
+      },
+      "dateStart": "2026-12-31T02:29:05.000Z",
+      "dateEnd": "2026-12-31T03:16:29.829Z",
+      "dateLabel": "12/30/2026, 6:29:05 PM - 12/30/2026, 7:16:29 PM",
+      "url": "https://gw2eww.github.io/fight-reports/?report=20261230-182905-eljt",
+      "publishedBy": "darkharasho",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 35,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 42,
+        "avgEnemySize": 46
+      }
+    },
     {
       "id": "20261228-174359-fwen",
       "title": "Unknown Commander",
